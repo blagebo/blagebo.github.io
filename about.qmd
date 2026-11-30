@@ -2,4 +2,7 @@
 title: "About"
 ---
 
-Research portfolio for AI Safety Assurance.
+AISA explores methods for evaluating, measuring and assuring the safety of artificial intelligence systems. Its
+research focuses on AI safety evaluations, measurement science, quantitative risk assessment, human-AI interaction
+and governance. The central objective is to understand how we can establish, validate and maintain evidence that AI
+systems meet safety expectations.
