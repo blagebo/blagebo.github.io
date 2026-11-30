@@ -8,7 +8,7 @@ title: "AISA"
 
 ### From Standalone Benchmarks to Human–AI Safety: The Case for Controlled Interaction Testing Before Deployment
 
-*Current research project · Work in progress*
+*Work in progress*
 
 Standalone AI safety evaluations provide important evidence about model capabilities and behaviour. But do they tell us enough about what happens when people interact with AI systems?
 
