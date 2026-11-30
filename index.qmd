@@ -1,15 +1,6 @@
 ---
-title: "   "
+title: "Articles"
 ---
-
-## Research interests
-
-- AI safety evaluation
-- Measurement science
-- Human–AI interaction
-- AI risk modelling and governance
-
-## Articles
 
 ### From Standalone Benchmarks to Human–AI Safety: The Case for Controlled Interaction Testing Before Deployment
 
