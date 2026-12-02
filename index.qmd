@@ -2,12 +2,11 @@
 title: "Articles"
 ---
 
-### From Standalone Benchmarks to Human–AI Safety: The Case for Controlled Interaction Testing Before Deployment
+### What Story Does an AI Safety Score Tell Us?
 
 *Work in progress*
 
-Standalone AI safety evaluations provide important evidence about model capabilities and behaviour. But do they tell us enough about what happens when people interact with AI systems?
+Tracing the Evidence from AI Safety Commitments to Operational Risk Management
 
-This project explores whether controlled human–AI interaction testing should complement standalone safety evaluations before deployment.
 
 

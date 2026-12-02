@@ -2,10 +2,10 @@
 title: "About"
 ---
 
-AISA explores methods for evaluating, measuring and assuring the safety of artificial intelligence systems. Its
-research focuses on AI safety evaluations, measurement science, human-AI interaction, risk modelling, mitigation
-and governance. The central objective is to understand how we can establish, validate and maintain evidence that 
-AI systems meet safety expectations.
+AISA explores methods for assuring the safety of artificial intelligence systems. Its research focuses on AI 
+safety evaluations, measurement science, human-AI interaction, risk modelling, mitigation and governance. The 
+central objective is to understand how we can establish and maintain evidence that AI systems meet safety 
+expectations.
 
 ## Research Interests
 - AI safety evaluation
