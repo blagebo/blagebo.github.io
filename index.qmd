@@ -2,11 +2,11 @@
 title: "Articles"
 ---
 
-### What Story Does an AI Safety Score Tell Us?
+### Management of Change in Frontier AI Systems 
+(A Practical Safety Assurance Perspective)
 
-*Work in progress*
+Changes to an AI system may invalidate assumptions, risk assessments, mitigations and evaluation evidence 
+established for an earlier configuration. A structured Management of Change process is therefore necessary to 
+maintain the validity of AI safety assurance.
 
-Tracing the Evidence from AI Safety Commitments to Operational Risk Management
-
-
-
+AI Safety Impact Analysis methodology
