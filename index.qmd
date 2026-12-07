@@ -11,6 +11,12 @@ precondition for sound decisions, yet it is rarely examined [@truongkoyejo2026ai
 The field has accumulated a large number of evaluation results, but comparatively little theory governing how 
 those results should be produced and interpreted.
 
+This article debates the following question: Should the measurement science underpinning AI safety evaluations be
+subject to dedicated regulatory requirements?
+
+The European Union established a harmonised legal framework for artificial intelligence through the AI Act
+[@euaiact2024].
+
 ## References
 
 ::: {#refs}
