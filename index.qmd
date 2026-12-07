@@ -4,6 +4,8 @@ title: "Articles"
 
 ### AI Safety Evaluations: A Measurement Science and Regulatory Perspective 
 
+*Work in progress*
+
 Decisions about AI systems (whether to deploy one, which to prefer, how to govern its use) rest on measurements 
 of quantities such as reasoning, planning and safety. The quality of those measurements is therefore a 
 precondition for sound decisions, yet it is rarely examined [@truongkoyejo2026aims].
@@ -20,6 +22,12 @@ In other words, we try to determine if existing AI governance frameworks establi
 scientific validity, reliability and robustness of AI safety evaluations. Further, we try to establish if any
 main gaps, ambiguities or inconsistencies exist. In the conclusion, we explore if additional regulatory or 
 standardisation measures could improve the scientific credibility of AI safety evaluations.
+
+This article examines six major frameworks relevant to the governance and measurement of AI safety evaluations. 
+These include the EU Artificial Intelligence Act and its General-Purpose AI Code of Practice, the NIST AI Risk 
+Management Framework and its Generative AI Profile, and two international standards: ISO/IEC 42001 and ISO/IEC 
+23894. Although these instruments differ in legal status, scope and intended application, they provide a useful 
+basis for examining how the scientific quality of AI evaluations is addressed across existing governance approaches.
 
 The European Union established a harmonised legal framework for artificial intelligence through the EU AI Act
 [@euaiact2024].
