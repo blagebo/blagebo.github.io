@@ -4,10 +4,9 @@ title: "Articles"
 
 ### AI Safety Evaluations: A Measurement Science and Regulatory Perspective 
 
-Decisions about AI systems (whether to deploy one, which to prefer, how to govern
-its use) rest on measurements of quantities such as reasoning, planning and safety.
-The quality of those measurements is therefore a precondition for sound decisions,
-yet it is rarely examined [@truongkoyejo2026aims].
+Decisions about AI systems (whether to deploy one, which to prefer, how to govern its use) rest on measurements 
+of quantities such as reasoning, planning and safety. The quality of those measurements is therefore a 
+precondition for sound decisions, yet it is rarely examined [@truongkoyejo2026aims].
 
 
 
