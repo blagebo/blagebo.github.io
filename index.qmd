@@ -8,7 +8,8 @@ Decisions about AI systems (whether to deploy one, which to prefer, how to gover
 of quantities such as reasoning, planning and safety. The quality of those measurements is therefore a 
 precondition for sound decisions, yet it is rarely examined [@truongkoyejo2026aims].
 
-
+The field has accumulated a large number of evaluation results, but comparatively little theory governing how 
+those results should be produced and interpreted.
 
 ## References
 
