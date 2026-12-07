@@ -9,13 +9,22 @@ of quantities such as reasoning, planning and safety. The quality of those measu
 precondition for sound decisions, yet it is rarely examined [@truongkoyejo2026aims].
 
 The field has accumulated a large number of evaluation results, but comparatively little theory governing how 
-those results should be produced and interpreted.
+those results should be produced and interpreted. The science of AI measurement is a fast-moving area with many 
+open challenges.
 
-This article debates the following question: Should the measurement science underpinning AI safety evaluations be
-subject to dedicated regulatory requirements?
+This article debates the following question: 
+- **To what extent do existing AI regulatory frameworks address the measurement science underpinning AI safety 
+evaluations?**
 
-The European Union established a harmonised legal framework for artificial intelligence through the AI Act
+In other words, we try to determine if existing AI governance frameworks establish requirements for ensuring the 
+scientific validity, reliability and robustness of AI safety evaluations. Further, we try to establish if any
+main gaps, ambiguities or inconsistencies exist. In the conclusion, we explore if additional regulatory or 
+standardisation measures could improve the scientific credibility of AI safety evaluations.
+
+The European Union established a harmonised legal framework for artificial intelligence through the EU AI Act
 [@euaiact2024].
+
+
 
 ## References
 
