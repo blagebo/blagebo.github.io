@@ -2,11 +2,16 @@
 title: "Articles"
 ---
 
-### Management of Change in Frontier AI Systems 
-(A Practical Safety Assurance Perspective)
+### AI Safety Evaluations: A Measurement Science and Regulatory Perspective 
 
-Changes to an AI system may invalidate assumptions, risk assessments, mitigations and evaluation evidence 
-established for an earlier configuration. A structured Management of Change process is therefore necessary to 
-maintain the validity of AI safety assurance.
+Decisions about AI systems (whether to deploy one, which to prefer, how to govern
+its use) rest on measurements of quantities such as reasoning, planning and safety.
+The quality of those measurements is therefore a precondition for sound decisions,
+yet it is rarely examined [@truongkoyejo2026aims].
 
-AI Safety Impact Analysis methodology
+
+
+## References
+
+::: {#refs}
+:::
