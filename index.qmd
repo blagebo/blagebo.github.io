@@ -15,6 +15,7 @@ those results should be produced and interpreted. The science of AI measurement 
 open challenges.
 
 This article debates the following question: 
+
 **To what extent do existing AI regulatory frameworks address the measurement science underpinning AI safety 
 evaluations?**
 
