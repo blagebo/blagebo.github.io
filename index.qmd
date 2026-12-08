@@ -30,22 +30,29 @@ Management Framework and its Generative AI Profile, and two international standa
 23894. Although these instruments differ in legal status, scope and intended application, they provide a useful 
 basis for examining how the scientific quality of AI evaluations is addressed across existing governance approaches.
 
-The EU General-Purpose AI Code of Practice states that systemic risk assessment is a multi-step process and model
-evaluations, referring to a range of methods used in assessing systemic risks of models, are integral along the 
-entire model lifecycle [@gpai2025]. However, the code does not go into details of the aforementioned model evaluation
-methods. As per the principle of cooperation, the Signatories recognise that systemic risk assessment and 
-mitigation merit significant investment of time and resources. They recognise the advantages of collaborative 
-efficiency, e.g. by sharing model evaluations methods and/or infrastructure. Also, as per the principle of innovation,
-the Signatories recognise that determining the most effective methods for understanding and ensuring the safety and security of
-general-purpose AI models with systemic risk remains an evolving challenge. One last principle, precautionary, 
-recognizes that for certain systemic risks the lack or quality of scientific data does not yet permit a complete 
-assessment.
+The EU General-Purpose AI Code of Practice recognises that systemic risk assessment is a multi-step process and 
+that model evaluations are integral throughout the model lifecycle. It also acknowledges that identifying and 
+implementing the most effective methods for understanding and ensuring the safety and security of general-purpose
+AI models with systemic risk remains an evolving challenge [@gpai2025].
 
-Measure 1.1 mentions that Signatories must create a state-of-the-art Safety and Security Framework, while Measure 1.3 
-states that the Framework must be assessed for adequacy, that is whether the processes and measures in the Framework 
-are appropriate for the systemic risks stemming from the Signatories' models.
+Under Commitment 1, signatories commit to adopting a state-of-the-art Safety and Security Framework. Measure 1.1 
+requires the creation of this Framework, including a description of the processes and measures used for systemic 
+risk assessment and mitigation.
 
+More specific requirements concerning the scientific quality of model evaluations are established in Appendix 3. 
+Appendix 3.1 explicitly requires model evaluations to be conducted with high scientific and technical rigour, 
+ensuring internal validity, external validity and reproducibility.
 
+Appendix 3.2 addresses model elicitation, requiring evaluation methods to minimise the risks of under-elicitation
+and model deception, including sandbagging. It also recognises that evaluation outcomes depend on factors such as
+test-time compute, rate limits, scaffolding, tool access, fine-tuning and prompt engineering.
+
+Furthermore, Appendix 3.5 requires independent external model evaluations, subject to specified exceptions. 
+Measure 7.3 establishes documentation requirements covering evaluation methods, tests, scoring procedures, model 
+elicitation and evaluation results.
+
+Taken together, these provisions demonstrate that the Code addresses several fundamental aspects of measurement 
+science, extending beyond the general requirement to conduct model evaluations.
 
 The European Union established a harmonised legal framework for artificial intelligence through the EU AI Act
 [@euaiact2024].
