@@ -30,6 +30,23 @@ Management Framework and its Generative AI Profile, and two international standa
 23894. Although these instruments differ in legal status, scope and intended application, they provide a useful 
 basis for examining how the scientific quality of AI evaluations is addressed across existing governance approaches.
 
+The EU General-Purpose AI Code of Practice states that systemic risk assessment is a multi-step process and model
+evaluations, referring to a range of methods used in assessing systemic risks of models, are integral along the 
+entire model lifecycle [@gpai2025]. However, the code does not go into details of the aforementioned model evaluation
+methods. As per the principle of cooperation, the Signatories recognise that systemic risk assessment and 
+mitigation merit significant investment of time and resources. They recognise the advantages of collaborative 
+efficiency, e.g. by sharing model evaluations methods and/or infrastructure. Also, as per the principle of innovation,
+the Signatories recognise that determining the most effective methods for understanding and ensuring the safety and security of
+general-purpose AI models with systemic risk remains an evolving challenge. One last principle, precautionary, 
+recognizes that for certain systemic risks the lack or quality of scientific data does not yet permit a complete 
+assessment.
+
+Measure 1.1 mentions that Signatories must create a state-of-the-art Safety and Security Framework, while Measure 1.3 
+states that the Framework must be assessed for adequacy, that is whether the processes and measures in the Framework 
+are appropriate for the systemic risks stemming from the Signatories' models.
+
+
+
 The European Union established a harmonised legal framework for artificial intelligence through the EU AI Act
 [@euaiact2024].
 
