@@ -30,14 +30,23 @@ Management Framework and its Generative AI Profile, and two international standa
 23894. Although these instruments differ in legal status, scope and intended application, they provide a useful 
 basis for examining how the scientific quality of AI evaluations is addressed across existing governance approaches.
 
-The EU General-Purpose AI Code of Practice recognises that systemic risk assessment is a multi-step process and 
+*General-Purpose AI Code of Practice*
+
+The EU General-Purpose AI Code of Practice recognises in the Safety and Security chapter that systemic risk assessment is a multi-step process and 
 that model evaluations are integral throughout the model lifecycle. It also acknowledges that identifying and 
 implementing the most effective methods for understanding and ensuring the safety and security of general-purpose
 AI models with systemic risk remains an evolving challenge [@gpai2025].
 
 Under Commitment 1, signatories commit to adopting a state-of-the-art Safety and Security Framework. Measure 1.1 
 requires the creation of this Framework, including a description of the processes and measures used for systemic 
-risk assessment and mitigation.
+risk assessment and mitigation. Measure 3.2 states that signatories will conduct at least state-of-the-art model 
+evaluations in the modalities relevant to the systemic risk to assess the model’s capabilities, propensities, 
+affordances, and/or effects, as specified in Appendix 3. Signatories will ensure that such model evaluations are
+designed and conducted using methods that are appropriate for the model and the systemic risk, and include 
+open-ended testing of the model to improve the understanding of the systemic risk, with a view to identifying 
+unexpected behaviours, capability boundaries, or emergent properties. Examples of model evaluation methods are:
+Q&A sets, task-based evaluations, benchmarks, red-teaming and other methods of adversarial testing, human uplift
+studies, model organisms, simulations, and/or proxy evaluations for classified materials.  
 
 More specific requirements concerning the scientific quality of model evaluations are established in Appendix 3. 
 Appendix 3.1 explicitly requires model evaluations to be conducted with high scientific and technical rigour, 
@@ -53,6 +62,8 @@ elicitation and evaluation results.
 
 Taken together, these provisions demonstrate that the Code addresses several fundamental aspects of measurement 
 science, extending beyond the general requirement to conduct model evaluations.
+
+*EU AI Act*
 
 The European Union established a harmonised legal framework for artificial intelligence through the EU AI Act
 [@euaiact2024].
