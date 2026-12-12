@@ -30,7 +30,7 @@ Management Framework and its Generative AI Profile, and two international standa
 23894. Although these instruments differ in legal status, scope and intended application, they provide a useful 
 basis for examining how the scientific quality of AI evaluations is addressed across existing governance approaches.
 
-*General-Purpose AI Code of Practice*
+**General-Purpose AI Code of Practice**
 
 The EU General-Purpose AI Code of Practice recognises in the Safety and Security chapter that systemic risk assessment is a multi-step process and 
 that model evaluations are integral throughout the model lifecycle. It also acknowledges that identifying and 
@@ -48,6 +48,7 @@ unexpected behaviours, capability boundaries, or emergent properties. Examples o
 Q&A sets, task-based evaluations, benchmarks, red-teaming and other methods of adversarial testing, human uplift
 studies, model organisms, simulations, and/or proxy evaluations for classified materials.  
 
+The Glossary further defines the internal and external validity concepts for model evaluations. 
 More specific requirements concerning the scientific quality of model evaluations are established in Appendix 3. 
 Appendix 3.1 explicitly requires model evaluations to be conducted with high scientific and technical rigour, 
 ensuring internal validity, external validity and reproducibility.
@@ -63,11 +64,41 @@ elicitation and evaluation results.
 Taken together, these provisions demonstrate that the Code addresses several fundamental aspects of measurement 
 science, extending beyond the general requirement to conduct model evaluations.
 
-*EU AI Act*
+**EU AI Act**
 
 The European Union established a harmonised legal framework for artificial intelligence through the EU AI Act
 [@euaiact2024].
+[...]
 
+**NIST AI Risk Management Framework**
+[...]
+
+**Gap analysis**
+The GPAI Code of Practice mentions internal and external validity, alongside reproducibility, as elements of scientific
+and technical rigour. The AI Measurement Science literature [@truongkoyejo2026aims] identifies five forms of validity
+evidence: content, criterion, construct, external and consequential validity.
+
+| Form | Key question | AI example | Typical evidence |
+|---|---|---|---|
+| **Content** | Does the benchmark cover the construct domain? | A reasoning benchmark tests only arithmetic. | Expert review; domain specification. |
+| **Criterion** | Do scores predict an external criterion? | Comparing benchmark scores with Arena Elo ratings. | Correlation with a gold standard. |
+| **Construct** | Does the benchmark measure the intended construct? | Convergent and discriminant evidence across benchmarks. | MTMM matrix; factor analysis. |
+| **External** | Do results generalise beyond test conditions? | English benchmark performance predicts multilingual performance. | Cross-context replication. |
+| **Consequential** | Are the social consequences of using scores appropriate? | Goodhart's law affecting safety benchmarks. | Impact analysis; misuse audit. |
+
+: Five forms of validity evidence for AI evaluation, adapted from Truong and Koyejo (2026, Table 1.1) {#tbl-validity}
+
+The five forms of validity evidence complement and extend the analytical framework of the Code. Explicitly 
+considering these dimensions could provide a more comprehensive basis for assessing whether AI safety evaluations
+measure what they claim to measure and justifying the decisions made on their basis.
+
+**Conclusion**
+The state-of-the-art in AI safety an security (required by the GPAI Code of Practice for Signatories) is itself
+a moving frontier. A useful initiative would be to establish an independent panel of experts to maintain a public,
+continuously updated Observatory of state-of-the art practices, safeguards, evaluation methods and supporting evidence.
+This would provide a reference point for developers, regulators and other stakeholders when assessing the adequacy
+of Safety and Security frameworks.
+[...] 
 
 
 ## References
