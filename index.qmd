@@ -66,14 +66,14 @@ science, extending beyond the general requirement to conduct model evaluations.
 
 **EU AI Act**
 
-The European Union established a harmonised legal framework for artificial intelligence through the EU AI Act
-[@euaiact2024].
 [...]
 
 **NIST AI Risk Management Framework**
+
 [...]
 
 **Gap analysis**
+
 The GPAI Code of Practice mentions internal and external validity, alongside reproducibility, as elements of scientific
 and technical rigour. The AI Measurement Science literature [@truongkoyejo2026aims] identifies five forms of validity
 evidence: content, criterion, construct, external and consequential validity.
@@ -92,12 +92,16 @@ The five forms of validity evidence complement and extend the analytical framewo
 considering these dimensions could provide a more comprehensive basis for assessing whether AI safety evaluations
 measure what they claim to measure and justifying the decisions made on their basis.
 
+[...]
+
 **Conclusion**
+
 The state-of-the-art in AI safety an security (required by the GPAI Code of Practice for Signatories) is itself
 a moving frontier. A useful initiative would be to establish an independent panel of experts to maintain a public,
 continuously updated Observatory of state-of-the art practices, safeguards, evaluation methods and supporting evidence.
 This would provide a reference point for developers, regulators and other stakeholders when assessing the adequacy
 of Safety and Security frameworks.
+
 [...] 
 
 
