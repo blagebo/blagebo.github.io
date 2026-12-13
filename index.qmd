@@ -114,15 +114,20 @@ measure what they claim to measure and justifying the decisions made on their ba
 
 **Recommendations**
 
-The state-of-the-art in AI safety an security (required by the GPAI Code of Practice for Signatories) is itself
+1) The state-of-the-art in AI safety an security (required by the GPAI Code of Practice for Signatories) is itself
 a moving frontier. A useful initiative would be to establish an independent panel of experts to maintain a public,
 continuously updated Observatory of state-of-the art practices, safeguards, evaluation methods and supporting evidence.
 This would provide a reference point for developers, regulators and other stakeholders when assessing the adequacy
 of Safety and Security frameworks.
+2) 
+3)
 
 [...] 
 
 **Conclusion**
+
+This analysis examined the extent to which existing AI regulatory and governance frameworks address the 
+measurement science underpinning AI safety evaluations.
 
 [...]
 
