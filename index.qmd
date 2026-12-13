@@ -66,9 +66,27 @@ science, extending beyond the general requirement to conduct model evaluations.
 
 **EU AI Act**
 
-[...]
+The EU AI Act addresses several aspects of measurement science, particularly through its requirements concerning 
+data quality, testing procedures, performance metrics and technical documentation. Article 15 is especially 
+significant, as it explicitly recognises the need for benchmarks and measurement methodologies and refers to 
+cooperation with metrology and benchmarking authorities. Articles 9, 10 and 11 complement these provisions 
+through requirements concerning predefined testing metrics and probabilistic thresholds, dataset quality, and 
+documentation of validation and testing procedures.
+
+Article 55(1)(a) requires providers of GPAI models with systemic risk to perform model evaluations in accordance 
+with standardised protocols and tools reflecting the state of the art, including conducting and documenting 
+adversarial testing.
+
+Nevertheless, while the Act establishes important foundations for the measurement and assessment of AI system 
+performance, it does not explicitly prescribe a comprehensive framework for establishing the scientific validity 
+of AI evaluations.
 
 **NIST AI Risk Management Framework**
+
+The NIST AI RMF [@nistairmf2023] organises AI risk-management activities into four high-level functions: 
+GOVERN, MAP, MEASURE and MANAGE. Each function is further divided into categories and subcategories that describe
+specific outcomes and associated actions. The MEASURE function is relevant to measurement science, 
+as it groups activities concerning the assessment, analysis and tracking of identified AI risks.
 
 [...]
 
@@ -94,7 +112,7 @@ measure what they claim to measure and justifying the decisions made on their ba
 
 [...]
 
-**Conclusion**
+**Recommendations**
 
 The state-of-the-art in AI safety an security (required by the GPAI Code of Practice for Signatories) is itself
 a moving frontier. A useful initiative would be to establish an independent panel of experts to maintain a public,
@@ -103,6 +121,10 @@ This would provide a reference point for developers, regulators and other stakeh
 of Safety and Security frameworks.
 
 [...] 
+
+**Conclusion**
+
+[...]
 
 
 ## References
