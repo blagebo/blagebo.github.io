@@ -120,7 +120,7 @@ continuously updated Observatory of state-of-the art practices, safeguards, eval
 This would provide a reference point for developers, regulators and other stakeholders when assessing the adequacy
 of Safety and Security frameworks.
 2) 
-3)
+3) 
 
 [...] 
 
