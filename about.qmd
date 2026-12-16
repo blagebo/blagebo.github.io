@@ -2,8 +2,8 @@
 title: "About"
 ---
 
-AISA explores methods for assuring the safety of artificial intelligence systems. The central objective is to 
-understand how we can establish and maintain evidence that AI systems meet safety expectations.
+AISA (AI Safety Assurance) is an independent research initiative exploring methods for establishing and 
+maintaining evidence of AI system safety.
 
 ## Research Interests
 - AI risk assessment
