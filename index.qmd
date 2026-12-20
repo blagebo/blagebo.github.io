@@ -8,7 +8,7 @@ title: "Articles"
 
 Decisions about AI systems (whether to deploy one, which to prefer, how to govern its use) rest on measurements 
 of quantities such as reasoning, planning and safety. The quality of those measurements is therefore a 
-precondition for sound decisions. The field has accumulated a large number of evaluation results, but comparatively 
+precondition for sound decisions. AI evaluation has produced a growing body of results, but comparatively 
 little theory governing how those results should be produced and interpreted [@truongkoyejo2026aims].
 
 This article debates the following: 
@@ -21,20 +21,30 @@ Validity is not defined identically across all measurement traditions. The conce
 emerged primarily in psychology and educational testing in the late 19th and early 20th centuries. Its development
 began with a relatively simple question: does a test actually measure what it is supposed to measure?
 
-Some historical accounts identify uses of the word validity in psychological measurement literature as early as 
-1884 but these early publications did not define it as a technical measurement concept.
+The emergence of measurement validity was preceded by the development of psychological testing in the late 19th 
+century. Francis Galton's establishment of the Anthropometric Laboratory in 1884 and James McKeen Cattell's 
+introduction of systematic mental testing in 1890 were important milestones in the development of psychological 
+measurement. The term validity appeared in psychological measurement literature by 1896 (Cattell and Farrand), 
+although its meaning had not yet been formalised. During the following decades, researchers increasingly discussed
+the validity of test methods, intelligence tests and measurement scales.
 
+In 1921, the Standardization Committee of the National Association of Directors of Educational Research [@buckingham1921report]
+wrote "two of the most important types of problems in measurement are those connected with the determination of 
+what a test measures and of how consistently it measures. The first should be called the problem of validity, 
+the second, the problem of reliability."
+
+Further, in his 1924 book, Ruch defines validity as the most fundamental criterion of a good examination, 
+describing it as the degree to which a test measures what it actually purports to measure [@ruch1924improvement]
+
+A similar definitial was adopted by Kelley (1927). 
 In Kelley's work, the problem of validity is that of whether a test really measures what it purports to measure
-[@kelley1927interpretation]. Kelley distinguishes between two forms of validity evidence: first-instance validity,
-based on the informed judgment of competent experts about whether a test measures worthwhile functions, adequately
-represents the subject and avoids giving undue weight to irrelevant elements; and second-instance validity, 
-established empirically by examining how well test results accomplish their claimed purpose, particularly through
-correlations with subsequent outcomes (real world results like success or failure that the test is intened to predict).
-He considers the second form the stronger and ultimately decisive test of validity.
-
-
-
-
+[@kelley1927interpretation]. He distinguishes between two forms of validity evidence. The first is based on the 
+informed judgment of competent experts regarding whether a test measures worthwhile functions, adequately 
+represents the subject, and avoids giving undue weight to irrelevant elements. The second is established 
+empirically by examining how well test results accomplish their claimed purpose, particularly through 
+correlations with subsequent outcomes (i.e., real-world results, such as academic or professional success, that 
+the test is intended to predict). Kelley regards the second form as the stronger and ultimately decisive test of
+validity.
 
 [...]
 
