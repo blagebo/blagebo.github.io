@@ -9,7 +9,7 @@ title: "Articles"
 Decisions about AI systems (whether to deploy one, which to prefer, how to govern its use) rest on measurements 
 of quantities such as reasoning, planning and safety. The quality of those measurements is therefore a 
 precondition for sound decisions. The field has accumulated a large number of evaluation results, but comparatively 
-little theory governing how those results should be produced and interpreted. [@truongkoyejo2026aims].
+little theory governing how those results should be produced and interpreted [@truongkoyejo2026aims].
 
 This article debates the following: 
 
@@ -17,7 +17,20 @@ This article debates the following:
 establishing the validity of AI evaluations? What improvements are needed to ensure that AI evaluation results 
 support justified interpretations and safety decisions?**
 
-To begin with, validity is not defined identically across all measurement traditions.
+Validity is not defined identically across all measurement traditions. The concept of measurement validity 
+emerged primarily in psychology and educational testing in the late 19th and early 20th centuries. Its development
+began with a relatively simple question: does a test actually measure what it is supposed to measure?
+
+Some historical accounts identify uses of the word validity in psychological measurement literature as early as 
+1884 but these early publications did not define it as a technical measurement concept.
+
+In Kelley's work, the problem of validity is that of whether a test really measures what it purports to measure
+[@kelley1927interpretation]. Kelley distinguishes between two forms of validity evidence: first-instance validity,
+based on the informed judgment of competent experts about whether a test measures worthwhile functions, adequately
+represents the subject and avoids giving undue weight to irrelevant elements; and second-instance validity, 
+established empirically by examining how well test results accomplish their claimed purpose, particularly through
+correlations with subsequent outcomes (real world results like success or failure that the test is intened to predict).
+He considers the second form the stronger and ultimately decisive test of validity.
 
 
 
