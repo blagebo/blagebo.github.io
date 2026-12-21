@@ -36,7 +36,7 @@ the second, the problem of reliability."
 Further, in his 1924 book, Ruch defines validity as the most fundamental criterion of a good examination, 
 describing it as the degree to which a test measures what it actually purports to measure [@ruch1924improvement]
 
-A similar definitial was adopted by Kelley (1927). 
+A similar definition was adopted by Kelley (1927). 
 In Kelley's work, the problem of validity is that of whether a test really measures what it purports to measure
 [@kelley1927interpretation]. He distinguishes between two forms of validity evidence. The first is based on the 
 informed judgment of competent experts regarding whether a test measures worthwhile functions, adequately 
@@ -143,9 +143,6 @@ of Safety and Security frameworks.
 [...] 
 
 **Conclusion**
-
-This analysis examined the extent to which existing AI regulatory and governance frameworks address the 
-measurement science underpinning AI safety evaluations.
 
 [...]
 
